@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/leaves",
+  "textures": {
+    "all": "savanna_update:block/baobab_leaves"
+  }
+}

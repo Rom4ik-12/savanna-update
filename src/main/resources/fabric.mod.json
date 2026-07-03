@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "savanna_update",
+  "version": "${version}",
+  "name": "Savanna Update",
+  "description": "Adds baobabs, nomadic villages, ostriches and antelopes to savannas.",
+  "authors": ["Kimi Code"],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/savanna_update/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "savannaupdate.SavannaUpdate"
+    ],
+    "client": [
+      "savannaupdate.client.SavannaUpdateClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.6",
+    "minecraft": "~26.1.0",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

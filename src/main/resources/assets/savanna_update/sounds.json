@@ -1,0 +1,30 @@
+{
+  "entity.ostrich.ambient": {
+    "subtitle": "subtitles.entity.savanna_update.ostrich.ambient",
+    "sounds": [
+      "savanna_update:entity/ostrich/ambient1",
+      "savanna_update:entity/ostrich/ambient2"
+    ]
+  },
+  "entity.ostrich.hurt": {
+    "subtitle": "subtitles.entity.savanna_update.ostrich.hurt",
+    "sounds": [
+      "savanna_update:entity/ostrich/hurt1",
+      "savanna_update:entity/ostrich/hurt2"
+    ]
+  },
+  "entity.antelope.ambient": {
+    "subtitle": "subtitles.entity.savanna_update.antelope.ambient",
+    "sounds": [
+      "savanna_update:entity/antelope/ambient1",
+      "savanna_update:entity/antelope/ambient2"
+    ]
+  },
+  "entity.antelope.hurt": {
+    "subtitle": "subtitles.entity.savanna_update.antelope.hurt",
+    "sounds": [
+      "savanna_update:entity/antelope/hurt1",
+      "savanna_update:entity/antelope/hurt2"
+    ]
+  }
+}

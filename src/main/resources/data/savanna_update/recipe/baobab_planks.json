@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "group": "planks",
+  "ingredients": [
+    "savanna_update:baobab_log"
+  ],
+  "result": {
+    "count": 4,
+    "id": "savanna_update:baobab_planks"
+  }
+}

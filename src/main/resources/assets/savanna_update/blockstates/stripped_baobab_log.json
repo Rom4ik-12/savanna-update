@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "axis=y": { "model": "savanna_update:block/stripped_baobab_log" },
+    "axis=z": { "model": "savanna_update:block/stripped_baobab_log", "x": 90 },
+    "axis=x": { "model": "savanna_update:block/stripped_baobab_log_horizontal", "x": 90, "y": 90 }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cross",
+  "textures": {
+    "cross": "savanna_update:block/baobab_sapling"
+  }
+}
